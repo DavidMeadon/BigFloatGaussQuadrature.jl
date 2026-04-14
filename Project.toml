@@ -1,13 +1,20 @@
 name = "BigFloatGaussQuadrature"
 uuid = "600b635d-223c-4749-8447-efecf87d0f81"
-authors = ["David Meadon"]
 version = "1.0.0-DEV"
+authors = ["David Meadon"]
+
+[deps]
+FastGaussQuadrature = "442a2c76-b920-505d-bb47-c5924d526838"
 
 [compat]
+FastGaussQuadrature = "1.1.0"
 julia = "1.12"
 
 [extras]
+GaussQuadrature = "d54b0c1a-921d-58e0-8e36-89d8069c0969"
+LegendrePolynomials = "3db4a2ba-fc88-11e8-3e01-49c72059a882"
+Roots = "f2b01f46-fcfa-551c-844a-d8ac1e96c665"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [targets]
-test = ["Test"]
+test = ["Test", "Roots", "LegendrePolynomials", "GaussQuadrature"]
